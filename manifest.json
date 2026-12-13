@@ -1,0 +1,27 @@
+{
+  "name": "セイトカンサツ｜気になる様子の記録",
+  "short_name": "セイトカンサツ",
+  "description": "名簿の名前をタップ（何人でも）→ 様子のタグ（体調・表情・友人関係・学習・持ち物・生活・家庭・よい姿…自分で編集可）→「気になる／様子見／よい変化」→ ひとこと、で記録。気づき：直近14日に気になる記録が3回以上の子、前の2週間より気になる",
+  "id": "/seito-kansatsu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be185d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
